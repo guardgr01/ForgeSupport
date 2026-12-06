@@ -1,0 +1,70 @@
+name: "Bug report"
+description: "Report a problem in a supported Forge addon."
+labels: ["Bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "GitHub issues and attachments are public. Remove personal information before posting."
+  - type: dropdown
+    id: addon
+    attributes:
+      label: "Affected addon"
+      options:
+        - "ForgeFrames"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: "Addon version"
+    validations:
+      required: true
+  - type: input
+    id: summary
+    attributes:
+      label: "Issue summary"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual behavior"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "In-game diagnostic report (if available)"
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: "Screenshots (optional)"
+    validations:
+      required: false
+  - type: dropdown
+    id: reproducibility
+    attributes:
+      label: "Reproducibility"
+      options:
+        - "Always"
+        - "Intermittent"
+        - "Once"
+        - "Unknown"
+    validations:
+      required: true
+
