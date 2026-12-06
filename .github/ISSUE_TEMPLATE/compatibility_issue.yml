@@ -1,0 +1,41 @@
+name: "Compatibility issue"
+description: "Report a conflict with another addon."
+labels: ["Compatibility"]
+body:
+  - type: markdown
+    attributes:
+      value: "GitHub issues and attachments are public. Remove personal information before posting."
+  - type: dropdown
+    id: addon
+    attributes:
+      label: "Affected addon"
+      options:
+        - "ForgeFrames"
+        - "Other"
+    validations:
+      required: true
+  - type: input
+    id: conflict
+    attributes:
+      label: "Conflicting addon"
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: "Versions of both addons"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce"
+    validations:
+      required: true
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: "Diagnostics (optional)"
+    validations:
+      required: false
+
